@@ -1,4 +1,4 @@
-Read-only mirror of `@arki/testing` v0.4.0. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/testing. Published 2026-11-23 with provenance https://www.npmjs.com/package/@arki/testing/v/0.4.0#provenance.
+Read-only mirror of `@arki/testing` v0.4.1. Source and issues: arki-labs/arki. Docs: https://arki.dev/packages/testing. Published 2026-12-01 with provenance https://www.npmjs.com/package/@arki/testing/v/0.4.1#provenance.
 
 # @arki/testing
 

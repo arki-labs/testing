@@ -1,6 +1,6 @@
 {
   "name": "@arki/testing",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Test tooling for TypeScript backends: testcontainers Postgres and Redis, typed factories, assertions, MSW mocking and AI judges.",
   "license": "MIT",
   "repository": {
@@ -136,6 +136,7 @@
     "src/**",
     "!src/**/*.test.ts",
     "!src/**/*.spec.ts",
+    "!src/**/*.test-d.ts",
     "!src/**/__fixtures__/**",
     "!src/**/*.calibration.test.ts",
     "docs/agent-guide.md",
@@ -148,10 +149,10 @@
     "package.json"
   ],
   "dependencies": {
-    "@arki/date": "0.5.2",
-    "@arki/failure": "0.4.0",
+    "@arki/date": "0.5.3",
+    "@arki/failure": "0.4.2",
     "@arki/log": "0.4.1",
-    "@arki/schema": "0.3.1",
+    "@arki/schema": "0.3.3",
     "@faker-js/faker": "^10.6.0",
     "@opentelemetry/sdk-metrics": "^2.12.0",
     "@opentelemetry/sdk-trace-base": "^2.12.0",
@@ -162,10 +163,10 @@
   "peerDependencies": {
     "@opentelemetry/api": "^1.9.1",
     "@playwright/test": "^1.64.0",
-    "@testcontainers/postgresql": "^12.2.0",
+    "@testcontainers/postgresql": "^12.2.2",
     "@testcontainers/redis": "^12.2.0",
     "msw": "^2.15.0",
-    "testcontainers": "^12.2.1",
+    "testcontainers": "^12.2.2",
     "vitest": "^5.0.3"
   },
   "peerDependenciesMeta": {
